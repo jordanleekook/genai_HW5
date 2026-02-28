@@ -1,0 +1,33 @@
+{
+  "channelId": "UCHnyfMqiRRG1u-2MsSQLbXA",
+  "videos": [
+    {
+      "id": "sample1",
+      "title": "Sample Veritasium Video 1",
+      "description": "Sample description.",
+      "duration": "PT10M30S",
+      "duration_seconds": 630,
+      "published_at": "2024-01-15T00:00:00Z",
+      "view_count": 1500000,
+      "like_count": 45000,
+      "comment_count": 1200,
+      "video_url": "https://www.youtube.com/watch?v=sample1",
+      "thumbnail": "https://i.ytimg.com/vi/sample1/hqdefault.jpg",
+      "transcript": null
+    },
+    {
+      "id": "sample2",
+      "title": "Sample Veritasium Video 2",
+      "description": "Sample description.",
+      "duration": "PT15M0S",
+      "duration_seconds": 900,
+      "published_at": "2024-02-01T00:00:00Z",
+      "view_count": 2100000,
+      "like_count": 62000,
+      "comment_count": 1800,
+      "video_url": "https://www.youtube.com/watch?v=sample2",
+      "thumbnail": "https://i.ytimg.com/vi/sample2/hqdefault.jpg",
+      "transcript": null
+    }
+  ]
+}
